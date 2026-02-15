@@ -1,0 +1,5 @@
+{
+  "name": "AutoReply AI Manager",
+  "description": "A React-based dashboard and simulator for an AI WhatsApp Auto-Reply bot using Gemini API.",
+  "requestFramePermissions": []
+}
